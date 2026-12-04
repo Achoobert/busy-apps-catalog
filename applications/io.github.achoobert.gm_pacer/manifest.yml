@@ -3,7 +3,7 @@ sourcecode:
   location:
     origin: https://github.com/Achoobert/busybar-game_mastering.git
     commit_sha: 661834a0e30172a51599772f28230ea6b10bd425  # v1.0.0
-category: productivity
+category: utilities
 short_description: "A time-left bar for tabletop RPG game masters: counts down your session from your calendar or a manual timer."
 description: '@CATALOG.md'
 changelog: First release.
